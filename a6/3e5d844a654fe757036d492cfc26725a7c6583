@@ -1,0 +1,21 @@
+frontend/src/components/MessageInput.jsx
+  s_04cf06b3bf8bfe::t_755fce270f4655 1-207
+frontend/src/components/layout/NavRail.jsx
+  s_04cf06b3bf8bfe::t_eb5c11cc3d9bb6 1-90
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.22",
+  "base_commit_sha": "a63e5d844a654fe757036d492cfc26725a7c6583",
+  "prompts": {},
+  "sessions": {
+    "s_04cf06b3bf8bfe": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "6d37e017-74da-4442-8d76-15f92c6c51a4",
+        "model": "default"
+      },
+      "human_author": "divyansh.chaudhary <divyansh.chaudhary@telekom-digital.com>"
+    }
+  }
+}
