@@ -1,0 +1,20 @@
+import express from "express";
+import protectRoute from "../middleware/auth-middleware.js";
+import { acceptRequest, blockUser, deleteMessage, editMessage, getChats, getMessages, getRequests, getUsersForSidebar, rejectRequest, removeChat, searchConversationMessages, searchUsers, sendMessage, unblockUser } from "../controllers/message-controller.js";
+
+const router = express.Router();
+router.get("/users", protectRoute, getUsersForSidebar);
+router.get("/search", protectRoute, searchUsers);
+router.get("/conversations", protectRoute, getChats);
+router.get("/requests", protectRoute, getRequests);
+router.put("/requests/:id/accept", protectRoute, acceptRequest);
+router.put("/requests/:id/reject", protectRoute, rejectRequest);
+router.post("/users/:userId/remove", protectRoute, removeChat);
+router.post("/users/:userId/block", protectRoute, blockUser);
+router.post("/users/:userId/unblock", protectRoute, unblockUser);
+router.get("/conversation/:conversationId/search", protectRoute, searchConversationMessages);
+router.patch("/:messageId", protectRoute, editMessage);
+router.delete("/:messageId", protectRoute, deleteMessage);
+router.get("/:id", protectRoute, getMessages);
+router.post("/send/:id", protectRoute, sendMessage);
+export default router;
